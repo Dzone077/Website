@@ -543,10 +543,10 @@ table tbody tr td td hr.soft {
     object-fit: contain;
   }
 
-  /* six robots read better as two rows of three than one scrolling strip */
+  /* eight robots read better as two rows of four than one scrolling strip */
   #content-research .card-media-tabbed .media-tabs {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     overflow-x: visible;
   }
 
@@ -570,17 +570,17 @@ table tbody tr td td hr.soft {
   }
 
   /* the all-robots overview spans the row above the per-robot picks, so those
-     shift by one and the row ends fall on 3n+1 */
+     shift by one and the row ends fall on 4n+1 */
   #content-research .card-media-tabbed .media-tab-all {
     grid-column: 1 / -1;
   }
 
   #content-research .card-media-tabbed .media-tab-all,
-  #content-research .card-media-tabbed .media-tab:nth-child(3n+1) {
+  #content-research .card-media-tabbed .media-tab:nth-child(4n+1) {
     border-right: 0;
   }
 
-  #content-research .card-media-tabbed .media-tab:nth-last-child(-n+3) {
+  #content-research .card-media-tabbed .media-tab:nth-last-child(-n+4) {
     border-bottom: 0;
   }
 
